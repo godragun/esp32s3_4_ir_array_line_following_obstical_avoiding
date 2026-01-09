@@ -26,13 +26,13 @@ This project features a line-following and obstacle-avoiding robot based on the 
 
 ## Hardware Requirements
 
-- ESP32-S3 development board
+- ESP32-S3 development board.
 - 4x IR sensors (for line tracking)
 - 2x HC-SR04 ultrasonic sensors (for obstacle avoidance)
 - Motor driver (e.g., L298N or TB6612FNG)
-- 2x DC motors with wheels
-- Chassis and battery pack
-- Miscellaneous: wires, breadboard or PCB, mounting hardware
+- 2x DC motors with wheels.
+- Chassis and battery pack.
+- Miscellaneous: wires, breadboard or PCB, mounting hardware.
 
 ---
 
